@@ -14,7 +14,7 @@ jobs:
       - run: pytest -q
       - run: python -m eval.run_eval --min-dev 0.78 --predictions predictions.jsonl  # fails CI if accuracy regresses
       - name: Eval gate vs committed baseline (per category and set, comments on the PR)
-        uses: Cavendish02/arabic-eval-gate@v1
+        uses: iam-kyuubi/arabic-eval-gate@v1
         with:
           predictions: predictions.jsonl
           metrics: exact

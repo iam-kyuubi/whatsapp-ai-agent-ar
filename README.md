@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cavendish02/whatsapp-ai-agent-ar/actions/workflows/ci.yml"><img src="https://github.com/Cavendish02/whatsapp-ai-agent-ar/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/iam-kyuubi/whatsapp-ai-agent-ar/actions/workflows/ci.yml"><img src="https://github.com/iam-kyuubi/whatsapp-ai-agent-ar/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/python-3.12-0E3B3A" alt="Python 3.12">
   <img src="https://img.shields.io/badge/FastAPI-n8n-0E3B3A" alt="FastAPI and n8n">
   <img src="https://img.shields.io/badge/Arabic-RTL-F2B544" alt="Arabic RTL">
